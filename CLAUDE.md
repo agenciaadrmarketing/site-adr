@@ -70,6 +70,25 @@ SEO convencional (há um `/llms.txt` gerado como complemento). Nunca prometer po
   têm `dateModified` = `PAGES_UPDATED` (site.ts), lastmod no sitemap e "Página atualizada em" visível.
   `npm run build` também gera `dist/llms-full.txt` (scripts/llms-full.mjs); `/llms.txt` traz FAQ e redes.
 
+## Posicionamento (26/11/2026, doc "ADR | Novo cliente ideal e posicionamento")
+
+- Cliente ideal: dono de consultório/clínica **já rodando e crescendo**, que pensa além do anúncio
+  (base, site, conteúdo, posicionamento), quer alguém para pensar junto, aguenta verdade difícil, confia
+  na pessoa e não tem braço nem tempo. Fora: quem quer só "apertador de botão", decide pelo menor preço,
+  está começando do zero ou quer agência grande. Foco de conteúdo segue médicos e clínicas.
+- **O site fica como está por ora** (não é prioridade; preço e CTA de diagnóstico pelo WhatsApp não mudam).
+  Não reescrever páginas existentes sem pedido do Caio.
+- **Páginas e textos novos** (artigos, landings, especialidades):
+  - primeira pessoa do Caio quando for voz dele ("eu conduzo…"), não "nós, a agência";
+  - sem "especialistas seniores"/"liderança sênior": no lugar do título, o fato concreto
+    (o fundador conduz cada projeto; quem fala com o cliente é quem executa; centenas de onboardings
+    e lançamentos de 6 dígitos — sem citar a agência anterior);
+  - sem termos que soem negativos ("poucos parceiros", "parceiros limitados", "só alguns clientes");
+  - visão de dono, não dica de iniciante; termo técnico sempre vira paciente, agenda ou faturamento;
+  - sem nome de cliente sem autorização por escrito.
+- Quando o Caio liberar mexer no site, revisar as frases antigas: `grep -rniE "liderança sênior|seniores|parceiros limitados|poucos parceiros|número restrito" src`
+  (index, sobre, serviços, metodologia, marketing-medico, blog/index, site.ts e "comerciais" de 5 artigos).
+
 ## Antes de entregar
 
 `npm run build` sem erros; Lighthouse local (mobile e desktop) com meta 90+ em todas as categorias
