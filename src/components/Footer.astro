@@ -1,5 +1,5 @@
 ---
-import { CONTACT, NAV, whatsappUrl } from '../data/site';
+import { CONTACT, NAV, SOCIAL, whatsappUrl } from '../data/site';
 import CtaFinal from './CtaFinal.astro';
 
 interface Props {
@@ -57,6 +57,7 @@ const year = new Date().getFullYear();
         <li><a href={whatsappUrl()} target="_blank" rel="noopener" data-wa="footer-contato">WhatsApp {CONTACT.whatsappDisplay}</a></li>
         <li><a href={`mailto:${CONTACT.email}`}>{CONTACT.email}</a></li>
         <li><a href="/contato/">Solicitar diagnóstico</a></li>
+        {SOCIAL.map((r) => <li><a href={r.url} target="_blank" rel="me noopener">{r.label}</a></li>)}
       </ul>
     </div>
     <div class="footer__col">

@@ -265,6 +265,13 @@ export const RECADOS = [
   { titulo: 'Já trocou de assessoria mais de uma vez?', texto: 'Gestor júnior não entende a jornada do paciente.', espera: 10000, pausa: 25000 },
 ];
 
+// Perfis oficiais: alimentam o sameAs do JSON-LD e os links visíveis do rodapé.
+export const SOCIAL = [
+  { label: 'Instagram', url: 'https://www.instagram.com/agencia.adrmarketing/' },
+  { label: 'YouTube', url: 'https://www.youtube.com/@ADRMKT' },
+  { label: 'TikTok', url: 'https://www.tiktok.com/@adr.marketing1' },
+];
+
 export const ORG_JSONLD = {
   '@type': ['Organization', 'ProfessionalService'],
   '@id': `${SITE.url}/#org`,
@@ -276,7 +283,7 @@ export const ORG_JSONLD = {
   telephone: CONTACT.whatsappDisplay,
   taxID: CONTACT.cnpj,
   areaServed: 'BR',
-  sameAs: ['https://www.instagram.com/agencia.adrmarketing/', 'https://www.youtube.com/@ADRMKT', 'https://www.tiktok.com/@adr.marketing1'],
+  sameAs: SOCIAL.map((r) => r.url),
   description:
     'Assessoria de marketing especializada em clínicas médicas, médicos e consultórios, com foco em tráfego pago, autoridade digital e captação de pacientes particulares.',
   knowsAbout: ['Marketing médico', 'Marketing para clínicas', 'Tráfego pago', 'Google Ads', 'Meta Ads', 'Captação de pacientes particulares'],
