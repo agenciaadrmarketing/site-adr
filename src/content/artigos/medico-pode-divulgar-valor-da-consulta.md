@@ -1,5 +1,5 @@
 ---
-title: "Médico pode divulgar o valor da consulta? Regra do CFM | ADR"
+title: "Médico pode divulgar o valor da consulta? Sim, com limites | ADR"
 h1: "Médico pode divulgar o valor da consulta? O que a norma permite e como informar o paciente"
 description: "Médico pode divulgar o valor da consulta? Sim, com limites: o que a Resolução CFM 2.336/2023 permite, o que veda e como informar o preço no WhatsApp."
 categoria: autoridade
@@ -8,6 +8,7 @@ palavraChave: "médico pode divulgar o valor da consulta"
 termos: ["divulgar valor de consulta médica", "preço da consulta no instagram", "como informar o valor da consulta ao paciente", "resolução cfm 2.336/2023 valores", "desconto em consulta médica", "parcelamento de consulta", "cobrança por falta em consulta"]
 resumo: "Sim. Desde a Resolução CFM nº 2.336/2023, em vigor desde março de 2024, o médico pode divulgar o valor da consulta e as formas de pagamento. O que continua vedado é usar o preço como chamariz: descontos promocionais, sorteios, premiações e pacotes promocionais. Informar o valor com clareza, no site, no perfil ou no WhatsApp, é compatível com a norma. Este é um conteúdo educativo; confira sempre o texto vigente no portal do CFM."
 datePublished: "2026-10-29"
+dateModified: "2026-12-07"
 status: publicada
 destaque: false
 ordem: 43

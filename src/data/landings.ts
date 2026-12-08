@@ -80,8 +80,8 @@ export const LANDINGS: Record<string, Landing> = {
 
   'google-ads-para-medicos': {
     slug: 'google-ads-para-medicos',
-    title: 'Google Ads para Médicos e Clínicas | ADR Marketing',
-    description: 'Google Ads para médicos: campanhas de pesquisa por especialidade e região, palavras-chave negativas, política de saúde do Google e foco em agendamento.',
+    title: 'Google Ads para Médicos e Clínicas: como funciona | ADR',
+    description: 'Google Ads para médicos e clínicas funciona onde há busca ativa: campanhas por especialidade e região, negativas, política de saúde e foco em agendamento.',
     kicker: 'Google Ads',
     h1: 'Google Ads para médicos',
     h1Accent: 'para quem já está procurando você',
@@ -125,8 +125,9 @@ export const LANDINGS: Record<string, Landing> = {
       { q: 'Posso anunciar meu nome e especialidade no Google?', a: 'Pode, informando especialidade, formação e forma de atendimento, sem promessa de resultado e sem sensacionalismo. O texto precisa respeitar a publicidade médica e as políticas de saúde do Google.' },
       { q: 'O Google Ads substitui o Perfil da Empresa no Google?', a: 'Não. O Perfil da Empresa aparece no mapa e não exige verba de anúncio; o Google Ads compra espaço na página de resultados. Os dois se reforçam: quem vê o anúncio e um perfil bem avaliado confia mais.' },
       { q: 'Médicos podem anunciar no Google Ads?', a: 'Podem. O Google permite anúncios de serviços médicos, com restrições para medicamentos, alguns procedimentos e segmentação por condição de saúde, e a Resolução CFM nº 2.336/2023 vale para o texto do anúncio: identificação do médico, sem promessa de resultado e sem sensacionalismo.' },
+      { q: 'Google Ads para clínicas é diferente de anunciar para um médico só?', a: 'Na clínica com várias especialidades, cada especialidade (ou cada médico) costuma ter campanha e verba próprias, com termos, região e página de destino específicos. Assim a verba não fica concentrada no termo mais barato e dá para medir o custo por paciente agendado de cada frente.' },
       { q: 'Quais erros mais desperdiçam verba no Google Ads médico?', a: 'Os mais comuns são correspondência ampla sem palavras-chave negativas (a verba vai para quem busca convênio, vaga, curso ou faculdade), uma única campanha misturando consulta e procedimento, página de destino lenta ou genérica, anúncios rodando em horários sem atendimento e medir só cliques em vez de agendamentos.' },
-      { q: 'Google Ads funciona para todas as especialidades?', a: 'Funciona melhor onde existe busca ativa: sintoma, exame, procedimento pelo nome ou especialidade na cidade. Em especialidades com pouca busca ou decisão muito longa, ele costuma complementar o Meta Ads. O diagnóstico mostra o volume de busca da especialidade na região antes de investir.' },
+      { q: 'Google Ads para médicos funciona?', a: 'Funciona onde existe busca ativa: sintoma, exame, procedimento pelo nome ou especialidade na cidade. Em especialidades com pouca busca ou decisão muito longa, ele costuma complementar o Meta Ads. O diagnóstico mostra o volume de busca da especialidade na região antes de investir.' },
     ],
     relacionados: [
       { label: 'Quanto custa um paciente no Google Ads', href: '/blog/quanto-custa-um-paciente-no-google-ads/', text: 'Artigo: como calcular o custo real por paciente.' },
@@ -139,8 +140,8 @@ export const LANDINGS: Record<string, Landing> = {
 
   'meta-ads-para-medicos': {
     slug: 'meta-ads-para-medicos',
-    title: 'Meta Ads para Médicos: Instagram e Facebook | ADR',
-    description: 'Meta Ads para médicos: anúncios no Instagram e no Facebook para construir autoridade e gerar contatos particulares, dentro das regras do CFM e da Meta.',
+    title: 'Meta Ads para Médicos, Clínicas e Consultórios | ADR',
+    description: 'Meta Ads para saúde: anúncios no Instagram e no Facebook para médicos, clínicas e consultórios, com autoridade e contatos particulares, nas regras do CFM.',
     kicker: 'Meta Ads',
     h1: 'Meta Ads para médicos',
     h1Accent: 'autoridade antes da primeira consulta',
@@ -183,6 +184,7 @@ export const LANDINGS: Record<string, Landing> = {
       { q: 'Posso usar o botão de WhatsApp nos anúncios?', a: 'Pode, mas para público que ainda não conhece o médico a conversa direta tende a trazer muito curioso. A ADR prefere página de destino ou formulário para público novo e o WhatsApp direto para remarketing, onde a intenção já é maior.' },
       { q: 'Impulsionar post é a mesma coisa que Meta Ads?', a: 'O impulsionamento é a forma mais simples de anunciar e oferece pouco controle de objetivo, público e medição. O Gerenciador de Anúncios permite estruturar campanhas por etapa da decisão e medir o que virou contato e agendamento.' },
       { q: 'Por que meu anúncio de saúde foi reprovado?', a: 'Os motivos mais comuns são frases que sugerem condição de saúde de quem vê, imagens de corpo ou de antes e depois e promessas de resultado. Ajustar o texto para falar do serviço e da avaliação médica costuma resolver.' },
+      { q: 'Meta Ads para saúde tem regras próprias?', a: 'Tem. Os Padrões de Publicidade da Meta não permitem anúncios que sugiram saber a condição de saúde de quem vê (como "você que sofre de…") e restringem imagens de corpo e de antes e depois. Somam-se a isso a Resolução CFM nº 2.336/2023 para médicos e as regras do conselho de cada profissão, como o CFO para dentistas.' },
       { q: 'Médico pode anunciar no Instagram?', a: 'Pode, dentro da Resolução CFM nº 2.336/2023 e dos Padrões de Publicidade da Meta: identificação do médico, sem promessa de resultado, sem antes e depois fora das regras e sem frases que sugiram que quem vê o anúncio tem uma condição de saúde.' },
     ],
     relacionados: [

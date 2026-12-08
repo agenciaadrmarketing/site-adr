@@ -1,5 +1,5 @@
 ---
-title: "SDR para clínicas: o que faz e quando ter | ADR Marketing"
+title: "SDR para clínicas e saúde: o que faz e quando ter | ADR"
 h1: "SDR para clínicas: o que faz, quando a clínica precisa de um e como estruturar a função"
 description: "SDR para clínicas: o que faz o pré-atendimento comercial, diferença para a recepção, quando contratar, rotina, metas coerentes e cuidados com ética e LGPD."
 categoria: comercial
@@ -8,6 +8,7 @@ palavraChave: "sdr para clínicas"
 termos: ["pré-atendimento em clínicas", "SDR na saúde", "qualificação de leads clínica", "atendimento comercial de clínica", "equipe comercial para clínica particular", "o que faz um SDR", "metas de SDR"]
 resumo: "SDR para clínicas é a pessoa dedicada a atender, qualificar e acompanhar os contatos que chegam pelo marketing até o agendamento. Diferente da recepção, que cuida da agenda e de quem já está no consultório, o SDR foca em quem ainda está decidindo: responde rápido, entende o que a pessoa procura, apresenta a consulta e faz o retorno de quem ficou de pensar. A função costuma fazer sentido quando o volume de contatos digitais passa do que a recepção consegue atender bem."
 datePublished: "2026-10-29"
+dateModified: "2026-12-07"
 status: publicada
 destaque: false
 ordem: 42

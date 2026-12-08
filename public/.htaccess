@@ -22,6 +22,11 @@ ErrorDocument 404 /404.html
   RewriteRule ^niches/nutri/?(index\.html)?$        /marketing-para-nutrologos/       [R=301,L]
   RewriteRule ^niches/urologia/?(index\.html)?$     /marketing-para-urologistas/      [R=301,L]
   RewriteRule ^niches/odonto/?(index\.html)?$       /marketing-para-dentistas/        [R=301,L]
+
+  # Sobras do WordPress antigo que o Google ainda rastreia: 410 (removido de vez).
+  RewriteRule ^(wp-admin|wp-content|wp-includes)(/.*)?$ - [G,L]
+  RewriteRule ^wp-[^/]*\.php$ - [G,L]
+  RewriteRule ^(comments/)?feed/?$ - [G,L]
 </IfModule>
 
 # ---------------------------------------------------------------------------

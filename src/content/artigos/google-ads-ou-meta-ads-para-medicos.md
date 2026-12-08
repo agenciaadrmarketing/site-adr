@@ -8,11 +8,14 @@ palavraChave: "google ads ou meta ads para médicos"
 termos: ["tráfego pago para médicos", "anúncios para clínicas", "google ads para consultório", "instagram ads para médicos", "custo por contato na saúde", "mídia paga médica"]
 resumo: "Google Ads captura quem já procura um tratamento, sintoma ou especialista na região: intenção alta, decisão rápida, concorrência por clique. Meta Ads (Instagram e Facebook) constrói desejo e confiança em quem ainda não decidiu: alcance maior, decisão mais longa, dependência de criativo e de atendimento. Procedimentos de busca ativa começam no Google; procedimentos eletivos e acompanhamentos longos pedem os dois canais, em papéis diferentes."
 datePublished: "2026-10-17"
+dateModified: "2026-12-07"
 status: publicada
 destaque: true
 ordem: 4
 relacionados: ["quanto-investir-em-marketing-medico", "como-avaliar-campanhas-de-marketing-medico", "do-anuncio-ao-agendamento"]
 comerciais:
+  - { label: "Google Ads para médicos", href: "/google-ads-para-medicos/", text: "Campanhas de pesquisa por especialidade e região, com negativas e política de saúde." }
+  - { label: "Meta Ads para médicos", href: "/meta-ads-para-medicos/", text: "Instagram e Facebook para médicos, clínicas e consultórios." }
   - { label: "Serviços da ADR", href: "/servicos/", text: "Tráfego pago para médicos e clínicas, conduzido pela liderança sênior." }
   - { label: "Guia de marketing médico", href: "/marketing-medico/", text: "Comparação geral entre os canais e publicidade médica." }
 fontes:
@@ -64,6 +67,8 @@ Pontos de atenção:
 - O custo por clique varia muito por termo e região; o planejamento de verba precisa considerar isso (veja [quanto investir em marketing médico](/blog/quanto-investir-em-marketing-medico/)).
 - Clique caro com atendimento lento é a combinação mais cara que existe.
 
+Como montar essa campanha de pesquisa (termos por especialidade e região, palavras-chave negativas e política de saúde) está na página de [Google Ads para médicos](/google-ads-para-medicos/).
+
 ## Quando o Meta Ads é o ponto de partida
 
 O Meta tende a ser o primeiro canal quando:
@@ -80,6 +85,8 @@ Pontos de atenção:
 - O Meta gera contatos mais cedo na decisão: mais volume, mais perguntas, mais trabalho para o comercial. Sem triagem e acompanhamento, a sensação é de "lead desqualificado".
 - O resultado depende do criativo: imagem, vídeo e texto precisam ser coerentes com a identidade do médico e com as normas de publicidade médica.
 - O Meta é o canal onde a tentação de promessa, "antes e depois" e sensacionalismo é maior — e onde a fiscalização ética e as políticas da plataforma mais pegam.
+
+Como estruturar campanhas no Instagram e no Facebook para médicos, clínicas e consultórios está na página de [Meta Ads para médicos](/meta-ads-para-medicos/).
 
 ## Google Ads × Meta Ads: comparação resumida
 
@@ -129,4 +136,4 @@ Um roteiro simples:
 
 ## Como a ADR combina os dois
 
-Na [metodologia da ADR](/metodologia/), a escolha do canal acontece no diagnóstico comercial prévio, a partir do procedimento, da região, do ticket e da maturidade do atendimento. Google Ads e Meta Ads são operados pela liderança sênior, com filtragem de público para atrair o perfil compatível com a clínica e com relatórios que vão além do clique: contatos, qualificados, agendamentos. O que cada frente inclui está descrito na página de [serviços](/servicos/).
+Na [metodologia da ADR](/metodologia/), a escolha do canal acontece no diagnóstico comercial prévio, a partir do procedimento, da região, do ticket e da maturidade do atendimento. Google Ads e Meta Ads são operados pela liderança sênior, com filtragem de público para atrair o perfil compatível com a clínica e com relatórios que vão além do clique: contatos, qualificados, agendamentos. Como os dois canais trabalham juntos está em [tráfego pago para médicos](/trafego-pago-para-medicos/), e o que cada frente inclui, na página de [serviços](/servicos/).

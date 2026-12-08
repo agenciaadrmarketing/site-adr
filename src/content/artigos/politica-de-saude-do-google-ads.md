@@ -1,5 +1,5 @@
 ---
-title: "Google Ads para saúde: por que reprova anúncio de clínica | ADR"
+title: "Regras do Google Ads para saúde: por que reprova anúncio | ADR"
 h1: "Google Ads e saúde: como a política da plataforma afeta os anúncios de médicos e clínicas"
 description: "Política de saúde do Google Ads: por que anúncios de clínicas e médicos são reprovados ou limitados e como corrigir sem arriscar a conta. Guia prático."
 categoria: trafego
@@ -8,6 +8,7 @@ palavraChave: "google ads saúde política"
 termos: ["política de saúde e medicamentos google ads", "anúncio reprovado google ads clínica", "google ads para médicos regras", "aprovação limitada google ads", "remarketing na área da saúde", "publicidade personalizada saúde", "anúncio de medicamento google ads", "conta suspensa google ads clínica"]
 resumo: "O Google Ads trata saúde como categoria sensível. A política de saúde e medicamentos restringe a promoção de medicamentos com prescrição, tratamentos não comprovados e alguns temas específicos; a política de publicidade personalizada limita o uso de dados de saúde para segmentar e fazer remarketing. Anúncios de clínicas costumam ser reprovados ou limitados por nome de medicamento, promessa de resultado, página de destino fraca ou segmentação inadequada. A correção começa no motivo exato indicado na conta, não em tentativas aleatórias."
 datePublished: "2026-10-29"
+dateModified: "2026-12-07"
 status: publicada
 destaque: false
 ordem: 18
